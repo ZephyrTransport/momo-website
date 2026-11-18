@@ -55,7 +55,7 @@ params:
     displayTitle: false
     displayLogo: true
     logo:
-      path: 'assets/images/JustMomo-trimmed.png'
+      path: 'assets/images/JustMomo-2.svg'
       width: 150
 
   search:
