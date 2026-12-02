@@ -733,6 +733,177 @@ a.email-link {
     color: var(--momo-x-red-1) !important;
 }
 
+/* 2027 Registration tab */
+.momo-reg {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+  margin: 1rem 0 2rem 0;
+}
+
+.momo-reg-info {
+  color: var(--momo-x-grey-4);
+
+  .reg-title {
+    font-size: 2.35rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 1.25rem;
+  }
+
+  p {
+    line-height: 1.45;
+    margin-bottom: 1rem;
+  }
+
+  .reg-subhead {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 2rem 0 1.25rem 0;
+  }
+
+  .reg-included {
+    list-style: none;
+    margin: 0 0 2.5rem 0;
+    padding: 0 0 0 1.5rem;
+
+    li {
+      position: relative;
+      padding-left: 3rem;
+      margin: 0 0 1.25rem 0;
+      line-height: 1.35;
+    }
+
+    li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.1em;
+      width: 1.6rem;
+      height: 1.5rem;
+      background-color: var(--momo-x-red-1);
+      -webkit-mask: url("/2027/CheckBox.png") center / contain no-repeat;
+      mask: url("/2027/CheckBox.png") center / contain no-repeat;
+    }
+  }
+
+  .reg-dates {
+    display: flex;
+    gap: 3rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .reg-date {
+    flex: 1 1 0;
+    background-color: var(--momo-x-grey-1);
+    padding: 1rem 0.75rem;
+
+    span {
+      display: block;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      margin-bottom: 0.4rem;
+    }
+
+    strong {
+      display: block;
+      font-size: 1.5rem;
+      line-height: 1.2;
+    }
+  }
+
+  .reg-know {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+
+  .reg-know ~ p {
+    font-size: 1rem;
+  }
+}
+
+.momo-reg-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--momo-x-red-1);
+  color: white;
+  padding: 1.5rem 2.5rem 2.5rem 2.5rem;
+
+  .sub-header {
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    color: #ffffffdd;
+    margin-bottom: 0.75rem;
+  }
+
+  img {
+    height: 80px;
+    width: fit-content;
+    margin: 0 0 0.5rem 0;
+  }
+
+  .card-title {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+  }
+
+  p {
+    font-size: 1.05rem;
+    line-height: 1.4;
+    color: #ffffffee;
+    margin: 0;
+  }
+
+  hr {
+    border: 0;
+    border-top: 1px solid #ffffff80;
+    margin: 2rem 0 1rem 0;
+  }
+
+  .reg-rates {
+    margin-bottom: 3rem;
+  }
+
+  .reg-rate {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.1rem 0;
+    border-bottom: 1px dashed #ffffff99;
+    line-height: 1.35;
+
+    small {
+      display: block;
+      font-size: 0.8rem;
+    }
+
+    strong {
+      font-weight: 700;
+      white-space: nowrap;
+    }
+  }
+
+  .reg-button {
+    align-self: center;
+    background-color: white;
+    color: var(--momo-x-red-1) !important;
+    font-size: 1.3rem;
+    font-weight: 700;
+    padding: 0.85rem 4rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .reg-button:hover {
+    background-color: var(--momo-x-grey-3);
+    color: white !important;
+  }
+}
+
 /* Hide desktop sidebar */
 @media (min-width: 767px) {
   .hextra-sidebar-container {
@@ -758,6 +929,22 @@ a.email-link {
 
   .momo-submissions {
     flex-direction: column;
+  }
+
+  .momo-reg {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width: 767px) {
+  .momo-reg-info {
+    .reg-title { font-size: 2rem; }
+    .reg-dates { gap: 1rem; }
+    .reg-date strong { font-size: 1.2rem; }
+  }
+  .momo-reg-card {
+    padding: 1.5rem 1.25rem 2rem 1.25rem;
+    .reg-button { padding: 0.85rem 2.5rem; }
   }
 }
 
